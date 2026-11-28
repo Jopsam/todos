@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "0b141f0a241112d7d311a40ff6f1d0f5",
+    "content-hash": "498e54f0a5f2263b5957277f2f8e3e21",
     "packages": [
         {
             "name": "blade-ui-kit/blade-heroicons",
@@ -3360,6 +3360,196 @@
             "time": "2026-11-07T03:57:16+00:00"
         },
         {
+            "name": "opis/json-schema",
+            "version": "2.6.3",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/opis/json-schema.git",
+                "reference": "fa37275e1604aee00d2868a22c432302e4455751"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/opis/json-schema/zipball/fa37275e1604aee00d2868a22c432302e4455751",
+                "reference": "fa37275e1604aee00d2868a22c432302e4455751",
+                "shasum": ""
+            },
+            "require": {
+                "ext-json": "*",
+                "opis/string": "^2.1",
+                "opis/uri": "^1.0",
+                "php": "^7.4 || ^8.0"
+            },
+            "require-dev": {
+                "ext-bcmath": "*",
+                "ext-intl": "*",
+                "phpunit/phpunit": "^9.0"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "2.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Opis\\JsonSchema\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "Apache-2.0"
+            ],
+            "authors": [
+                {
+                    "name": "Sorin Sarca",
+                    "email": "sarca_sorin@hotmail.com"
+                },
+                {
+                    "name": "Marius Sarca",
+                    "email": "marius.sarca@gmail.com"
+                }
+            ],
+            "description": "Json Schema Validator for PHP",
+            "homepage": "https://opis.io/json-schema",
+            "keywords": [
+                "json",
+                "json-schema",
+                "schema",
+                "validation",
+                "validator"
+            ],
+            "support": {
+                "issues": "https://github.com/opis/json-schema/issues",
+                "source": "https://github.com/opis/json-schema/tree/2.6.3"
+            },
+            "time": "2026-11-24T20:14:32+00:00"
+        },
+        {
+            "name": "opis/string",
+            "version": "2.2.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/opis/string.git",
+                "reference": "56523d2610f4bf77b7400644b4cadf578b157a11"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/opis/string/zipball/56523d2610f4bf77b7400644b4cadf578b157a11",
+                "reference": "56523d2610f4bf77b7400644b4cadf578b157a11",
+                "shasum": ""
+            },
+            "require": {
+                "ext-iconv": "*",
+                "ext-json": "*",
+                "php": "^7.4 || ^8.0"
+            },
+            "require-dev": {
+                "phpunit/phpunit": "^9.0"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "2.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Opis\\String\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "Apache-2.0"
+            ],
+            "authors": [
+                {
+                    "name": "Marius Sarca",
+                    "email": "marius.sarca@gmail.com"
+                },
+                {
+                    "name": "Sorin Sarca",
+                    "email": "sarca_sorin@hotmail.com"
+                }
+            ],
+            "description": "Multibyte strings as objects",
+            "homepage": "https://opis.io/string",
+            "keywords": [
+                "multi-byte",
+                "opis",
+                "string",
+                "string manipulation",
+                "utf-8"
+            ],
+            "support": {
+                "issues": "https://github.com/opis/string/issues",
+                "source": "https://github.com/opis/string/tree/2.2.0"
+            },
+            "time": "2026-11-24T21:41:01+00:00"
+        },
+        {
+            "name": "opis/uri",
+            "version": "1.2.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/opis/uri.git",
+                "reference": "d3d5d7fd43acb178d5dc16d2e1b18b2ab8235c47"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/opis/uri/zipball/d3d5d7fd43acb178d5dc16d2e1b18b2ab8235c47",
+                "reference": "d3d5d7fd43acb178d5dc16d2e1b18b2ab8235c47",
+                "shasum": ""
+            },
+            "require": {
+                "opis/string": "^2.0",
+                "php": "^7.4 || ^8.0"
+            },
+            "require-dev": {
+                "phpunit/phpunit": "^9"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "1.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Opis\\Uri\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "Apache-2.0"
+            ],
+            "authors": [
+                {
+                    "name": "Marius Sarca",
+                    "email": "marius.sarca@gmail.com"
+                },
+                {
+                    "name": "Sorin Sarca",
+                    "email": "sarca_sorin@hotmail.com"
+                }
+            ],
+            "description": "Build, parse and validate URIs and URI-templates",
+            "homepage": "https://opis.io",
+            "keywords": [
+                "URI Template",
+                "parse url",
+                "punycode",
+                "uri",
+                "uri components",
+                "url",
+                "validate uri"
+            ],
+            "support": {
+                "issues": "https://github.com/opis/uri/issues",
+                "source": "https://github.com/opis/uri/tree/1.2.0"
+            },
+            "time": "2026-11-24T20:01:02+00:00"
+        },
+        {
             "name": "phpoption/phpoption",
             "version": "1.10.0",
             "source": {
@@ -4263,13 +4453,20 @@
         {
             "name": "streams/api",
             "version": "1.0.x-dev",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/laravel-streams/streams-api.git",
+                "reference": "e8dfc2356ed4f70def912db959e9b83692b7f938"
+            },
             "dist": {
-                "type": "path",
-                "url": "../_packages/streams-api",
-                "reference": "e134185dac81b9c317b841dcf209c961bcd26dc0"
+                "type": "zip",
+                "url": "https://api.github.com/repos/laravel-streams/streams-api/zipball/e8dfc2356ed4f70def912db959e9b83692b7f938",
+                "reference": "e8dfc2356ed4f70def912db959e9b83692b7f938",
+                "shasum": ""
             },
             "require": {
                 "justinrainbow/json-schema": "^5.2",
+                "php": "^8.2",
                 "streams/core": "^2.0"
             },
             "require-dev": {
@@ -4277,16 +4474,16 @@
                 "laravel/pint": "^1.25",
                 "streams/testing": "^1.0"
             },
+            "default-branch": true,
             "type": "streams-addon",
             "extra": {
-                "branch-alias": {
-                    "dev-master": "1.x-dev",
-                    "dev-develop": "1.1.x-dev"
-                },
                 "laravel": {
                     "providers": [
                         "Streams\\Api\\ApiServiceProvider"
                     ]
+                },
+                "branch-alias": {
+                    "dev-develop": "1.1.x-dev"
                 }
             },
             "autoload": {
@@ -4294,11 +4491,7 @@
                     "Streams\\Api\\": "src/"
                 }
             },
-            "autoload-dev": {
-                "psr-4": {
-                    "Streams\\Api\\Tests\\": "tests/"
-                }
-            },
+            "notification-url": "https://packagist.org/downloads/",
             "license": [
                 "MIT"
             ],
@@ -4309,10 +4502,13 @@
                 }
             ],
             "description": "A RESTful API for Laravel Streams.",
-            "transport-options": {
-                "symlink": true,
-                "relative": true
-            }
+            "homepage": "https://streams.dev",
+            "support": {
+                "docs": "https://streams.dev/docs/api/introduction",
+                "issues": "https://github.com/laravel-streams/streams-api/issues",
+                "source": "https://github.com/laravel-streams/streams-api"
+            },
+            "time": "2026-11-14T13:05:25+00:00"
         },
         {
             "name": "streams/core",
@@ -4320,12 +4516,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/laravel-streams/streams-core.git",
-                "reference": "5fd458f43618f9e744f7c43646242491394508fc"
+                "reference": "5c61e9f5b121d0bfafd6c449380628eb823e97cc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/laravel-streams/streams-core/zipball/5fd458f43618f9e744f7c43646242491394508fc",
-                "reference": "5fd458f43618f9e744f7c43646242491394508fc",
+                "url": "https://api.github.com/repos/laravel-streams/streams-core/zipball/5c61e9f5b121d0bfafd6c449380628eb823e97cc",
+                "reference": "5c61e9f5b121d0bfafd6c449380628eb823e97cc",
                 "shasum": ""
             },
             "require": {
@@ -4336,8 +4532,9 @@
                 "laravel/framework": "^10|^11|^12",
                 "laravel/scout": "^10|^11",
                 "nicmart/string-template": "^0.1",
+                "php": "^8.2",
                 "spatie/laravel-html": "^3.3",
-                "symfony/yaml": "^6.0",
+                "symfony/yaml": "^6.2|^7.0",
                 "tmarois/filebase": "^1.0"
             },
             "require-dev": {
@@ -4359,9 +4556,6 @@
                     "providers": [
                         "Streams\\Core\\StreamsServiceProvider"
                     ]
-                },
-                "branch-alias": {
-                    "dev-master": "2.x-dev"
                 }
             },
             "autoload": {
@@ -4383,35 +4577,50 @@
                 }
             ],
             "description": "A domain-driven, code-configured, flat-file application platform for Laravel.",
+            "homepage": "https://streams.dev",
             "support": {
+                "docs": "https://streams.dev/docs/core/introduction",
                 "issues": "https://github.com/laravel-streams/streams-core/issues",
-                "source": "https://github.com/laravel-streams/streams-core/tree/2.0"
+                "source": "https://github.com/laravel-streams/streams-core"
             },
-            "time": "2026-09-29T16:32:01+00:00"
+            "time": "2026-11-14T16:34:52+00:00"
         },
         {
             "name": "streams/sdk",
-            "version": "dev-1.0",
+            "version": "1.0.x-dev",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/laravel-streams/streams-sdk.git",
+                "reference": "9b46ee5a022da25073c80a402627ca362f7e3146"
+            },
             "dist": {
-                "type": "path",
-                "url": "../_packages/streams-sdk",
-                "reference": "563babf4801b4058ce9a4fd82877314c26e74a71"
+                "type": "zip",
+                "url": "https://api.github.com/repos/laravel-streams/streams-sdk/zipball/9b46ee5a022da25073c80a402627ca362f7e3146",
+                "reference": "9b46ee5a022da25073c80a402627ca362f7e3146",
+                "shasum": ""
             },
             "require": {
                 "nikic/php-parser": "^4.14 || ^5.0",
+                "opis/json-schema": "^2.3",
+                "php": "^8.2",
                 "streams/core": "^2.0"
             },
             "require-dev": {
-                "streams/testing": "^1.0"
+                "laravel/framework": "^12.41",
+                "laravel/mcp": "^1.0",
+                "livewire/livewire": "^3.6",
+                "mockery/mockery": "^1.6",
+                "orchestra/testbench-core": "^10.0",
+                "phpunit/phpunit": "^11.5"
             },
             "suggest": {
+                "laravel/mcp": "Required to run the Streams MCP server for AI agents (php artisan mcp:start streams). Needs Laravel 11.45+ or 12.41+.",
+                "livewire/livewire": "Required by the components streams:livewire generates (^3.0).",
                 "spatie/ignition": "Optional: surface streams:make fix solutions in Ignition and Flare error pages."
             },
+            "default-branch": true,
             "type": "streams-addon",
             "extra": {
-                "branch-alias": {
-                    "dev-master": "1.x-dev"
-                },
                 "laravel": {
                     "providers": [
                         "Streams\\Sdk\\SdkServiceProvider"
@@ -4423,30 +4632,38 @@
                     "Streams\\Sdk\\": "src/"
                 }
             },
-            "autoload-dev": {
-                "psr-4": {
-                    "Streams\\Sdk\\Tests\\": "tests/"
-                }
-            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
             "authors": [
                 {
                     "name": "Ryan Thompson",
                     "email": "ryan@pyrocms.com"
                 }
             ],
-            "description": "Dev tools for Laravel + Streams.",
-            "transport-options": {
-                "symlink": true,
-                "relative": true
-            }
+            "description": "Artisan generators, stream definition validation, and a local MCP server for Laravel Streams.",
+            "homepage": "https://streams.dev",
+            "support": {
+                "docs": "https://streams.dev/docs/sdk/introduction",
+                "issues": "https://github.com/laravel-streams/streams-sdk/issues",
+                "source": "https://github.com/laravel-streams/streams-sdk"
+            },
+            "time": "2026-11-14T17:46:59+00:00"
         },
         {
             "name": "streams/ui",
             "version": "1.0.x-dev",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/laravel-streams/streams-ui.git",
+                "reference": "02762183e75458b61dff9af1981e231b2dff173b"
+            },
             "dist": {
-                "type": "path",
-                "url": "../_packages/streams-ui",
-                "reference": "bea92c6335664fd967af9f48a8c27ba755b3300e"
+                "type": "zip",
+                "url": "https://api.github.com/repos/laravel-streams/streams-ui/zipball/02762183e75458b61dff9af1981e231b2dff173b",
+                "reference": "02762183e75458b61dff9af1981e231b2dff173b",
+                "shasum": ""
             },
             "require": {
                 "blade-ui-kit/blade-heroicons": "^2.0",
@@ -4456,17 +4673,18 @@
             },
             "require-dev": {
                 "laravel/pint": "^1.25",
-                "streams/testing": "^1.0"
+                "streams/testing": "^1.0.x-dev"
             },
+            "default-branch": true,
             "type": "streams-addon",
             "extra": {
-                "branch-alias": {
-                    "dev-master": "1.x-dev"
-                },
                 "laravel": {
                     "providers": [
                         "Streams\\Ui\\UiServiceProvider"
                     ]
+                },
+                "branch-alias": {
+                    "dev-master": "1.x-dev"
                 }
             },
             "autoload": {
@@ -4474,11 +4692,7 @@
                     "Streams\\Ui\\": "src/"
                 }
             },
-            "autoload-dev": {
-                "psr-4": {
-                    "Streams\\Ui\\Tests\\": "tests/"
-                }
-            },
+            "notification-url": "https://packagist.org/downloads/",
             "license": [
                 "MIT"
             ],
@@ -4489,10 +4703,11 @@
                 }
             ],
             "description": "A RESTful inspired UI for Laravel Streams.",
-            "transport-options": {
-                "symlink": true,
-                "relative": true
-            }
+            "support": {
+                "issues": "https://github.com/laravel-streams/streams-ui/issues",
+                "source": "https://github.com/laravel-streams/streams-ui/tree/1.0"
+            },
+            "time": "2026-11-10T14:52:07+00:00"
         },
         {
             "name": "symfony/clock",
