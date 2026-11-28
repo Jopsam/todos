@@ -25,3 +25,9 @@ Thumbs.db
 
 # Local dogfood only (ADR-SALLT checkout)
 packages/adr-sallt
+
+# Streams filebase entries written at runtime (and by tests)
+/streams/data/
+
+# Local admin credentials for the panel login
+/.env.state
