@@ -9,6 +9,30 @@ php artisan streams:onboard --recipe=todos --apply
 
 Do not hand-maintain domain/UI plumbing here — rebase onto a fresh `--apply` when generators change.
 
+## Setup
+
+Requires PHP 8.2+ with `pdo_sqlite`, Composer, and Node/npm. Every dependency installs from Packagist, npm, or GitHub, so no sibling checkouts are needed.
+
+```bash
+git clone https://github.com/RyanThompson/todos.git
+cd todos
+composer run setup   # install, copy .env, generate key, create SQLite and migrate
+npm ci
+npm run build
+```
+
+The panel login reads `.env.state`, which setup does not create yet. Create it with the demo credentials:
+
+```bash
+php -r 'echo "ADMIN_EMAIL=admin@todos.test\nADMIN_PASSWORD=".password_hash("password", PASSWORD_BCRYPT)."\n";' > .env.state
+```
+
+Then run the app at `http://localhost:8000`:
+
+```bash
+composer run dev
+```
+
 ## Walk through
 
 | URL | What |
